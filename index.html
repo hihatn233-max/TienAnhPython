@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090c">
+  <meta name="copyright" content="© 2026 TienAnh2011. All Rights Reserved.">
+  <meta name="author" content="TienAnh2011">
+  <meta name="description" content="TienAnh2011 HUB — AI assistant và bộ công cụ cho học tập, sáng tạo, lập trình và năng suất.">
+  <title>TienAnh2011 HUB — AI Workspace</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="TienAnh2011 trang chủ">
+        <span class="brand-mark">C<span>3</span></span>
+        <span><b>TienAnh2011</b><small>HUB / WORKSPACE</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <button class="nav-item active" data-view="home"><span>▦</span> Tổng quan</button>
+        <button class="nav-item nav-ai" data-view="ai"><span>✦</span> AI Assistant <i class="nav-new">NEW</i></button>
+        <button class="nav-item" data-view="developer"><span>⌘</span> Developer</button>
+        <button class="nav-item" data-view="text"><span>文</span> Text Lab</button>
+        <button class="nav-item" data-view="productivity"><span>◷</span> Productivity</button>
+        <button class="nav-item" data-view="utilities"><span>◈</span> Tiện ích</button>
+      </nav>
+      <div class="side-label side-label-bottom">PERSONAL</div>
+      <nav class="nav">
+        <button class="nav-item" data-view="saved"><span>♡</span> Đã lưu</button>
+        <button class="nav-item" data-view="settings"><span>⚙</span> Cài đặt</button>
+        <button class="nav-item" data-view="about"><span>ⓘ</span> Giới thiệu</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div><span>Hệ thống hoạt động</span>
+        <small>VERSION 2.0.0</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuToggle" aria-label="Mở menu">☰</button>
+        <div class="breadcrumb">TienAnh2011 <span>/</span> <b id="crumb">Tổng quan</b></div>
+        <div class="top-actions">
+          <label class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Tìm công cụ..."><kbd>⌘ K</kbd></label>
+          <button class="avatar" title="Không cần tài khoản">C</button>
+        </div>
+      </header>
+
+      <section class="view active" id="view-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><i></i> YOUR DIGITAL TOOLBOX</div>
+            <h1>Làm việc thông minh.<br><em>Tiến xa hơn.</em></h1>
+            <p>Một workspace thế hệ mới kết hợp AI hỏi đáp, công cụ lập trình, xử lý văn bản và quản lý công việc — gọn gàng trên mọi thiết bị.</p>
+            <div class="hero-actions"><button class="primary-btn" data-go="ai">Trò chuyện với AI <span>✦</span></button><button class="ghost-btn" data-go="developer">Khám phá công cụ ↗</button></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+            <div class="core-logo">C<span>3</span></div>
+            <div class="float-tag tag-a">AI / ONLINE READY</div><div class="float-tag tag-b">TOOLS / 12</div>
+            <div class="spark spark-a"></div><div class="spark spark-b"></div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">QUICK ACCESS</div><h2>Công cụ nổi bật</h2></div>
+          <button class="text-btn" data-go="developer">Xem tất cả <span>→</span></button>
+        </div>
+        <div class="tool-grid">
+          <button class="tool-card ai-feature-card" data-go="ai"><span class="tool-icon red">✦</span><b>AI Assistant</b><small>Hỏi đáp, học tập, viết và lập trình</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="json"><span class="tool-icon red">{"}"}</span><b>JSON Studio</b><small>Định dạng & kiểm tra JSON</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="text"><span class="tool-icon purple">Aa</span><b>Text Counter</b><small>Đếm từ và ký tự tức thì</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="base64"><span class="tool-icon blue">64</span><b>Base64 Lab</b><small>Mã hóa & giải mã văn bản</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="todo"><span class="tool-icon orange">✓</span><b>Task Board</b><small>Quản lý việc cần làm</small><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="bottom-grid">
+          <div class="panel welcome-panel"><div class="panel-top"><span class="eyebrow">BUILT FOR EVERYDAY</span><span class="pill">FREE</span></div><h3>Mọi thứ cần thiết,<br>trong một nơi.</h3><p>Các công cụ cơ bản chạy ngay trên trình duyệt. Khi dùng AI, nội dung câu hỏi sẽ được gửi bảo mật qua backend tới nhà cung cấp AI để tạo câu trả lời.</p><button class="text-btn" data-go="settings">Tìm hiểu cài đặt →</button></div>
+          <div class="panel stats-panel"><div class="eyebrow">YOUR WORKSPACE</div><div class="stat-row"><div><strong id="taskStat">0</strong><small>Việc đã hoàn thành</small></div><div><strong id="noteStat">0</strong><small>Ghi chú đã lưu</small></div></div><div class="progress-track"><span id="taskProgress"></span></div><small class="muted">Dữ liệu được lưu trên thiết bị này.</small></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-developer">
+        <div class="page-heading"><div class="eyebrow">BUILD / DEBUG / CONVERT</div><h1>Developer <em>Tools</em></h1><p>Các tiện ích nhỏ giúp quy trình phát triển gọn và nhanh hơn.</p></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-tool="json"><span class="tool-icon red">{"}"}</span><b>JSON Studio</b><small>Format, minify và validate JSON</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="base64"><span class="tool-icon blue">64</span><b>Base64 Lab</b><small>Encode / decode UTF-8</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="url"><span class="tool-icon green">％</span><b>URL Encoder</b><small>Mã hóa và giải mã URL</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="color"><span class="tool-icon purple">◉</span><b>Color Studio</b><small>Chọn màu và sao chép HEX</small><span class="card-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="view" id="view-text">
+        <div class="page-heading"><div class="eyebrow">WRITE / CLEAN / COMPARE</div><h1>Text <em>Lab</em></h1><p>Xử lý văn bản nhanh chóng ngay trên thiết bị.</p></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-tool="text"><span class="tool-icon purple">Aa</span><b>Text Counter</b><small>Đếm từ, ký tự, dòng</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="case"><span class="tool-icon orange">Aa</span><b>Case Converter</b><small>Hoa, thường, Title Case</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="duplicates"><span class="tool-icon blue">≡</span><b>Line Cleaner</b><small>Xóa dòng trùng lặp</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="compare"><span class="tool-icon green">⇄</span><b>Text Compare</b><small>So sánh hai đoạn văn bản</small><span class="card-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="view" id="view-productivity">
+        <div class="page-heading"><div class="eyebrow">PLAN / FOCUS / REMEMBER</div><h1>Productivity <em>Space</em></h1><p>Giữ công việc và ý tưởng của bạn có tổ chức.</p></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-tool="todo"><span class="tool-icon orange">✓</span><b>Task Board</b><small>Thêm, hoàn thành, xóa công việc</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="notes"><span class="tool-icon purple">▤</span><b>Quick Notes</b><small>Ghi chú tự động lưu</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="pomodoro"><span class="tool-icon red">◷</span><b>Focus Timer</b><small>Phiên tập trung 25 phút</small><span class="card-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="view" id="view-utilities">
+        <div class="page-heading"><div class="eyebrow">SMALL TOOLS / BIG HELP</div><h1>Everyday <em>Utilities</em></h1><p>Các tiện ích nhanh cho công việc hằng ngày.</p></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-tool="calculator"><span class="tool-icon blue">±</span><b>Calculator</b><small>Máy tính cơ bản</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="color"><span class="tool-icon purple">◉</span><b>Color Studio</b><small>Chọn và sao chép màu</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-tool="pomodoro"><span class="tool-icon red">◷</span><b>Focus Timer</b><small>Đồng hồ tập trung</small><span class="card-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="view" id="view-ai">
+        <div class="page-heading ai-page-heading"><div class="eyebrow"><i class="status-dot"></i> INTELLIGENCE / CHAT</div><h1>AI <em>Assistant</em></h1><p>Trợ lý đa năng cho học tập, ý tưởng, viết lách và lập trình. Hỏi bằng tiếng Việt hoặc ngôn ngữ bạn đang dùng.</p></div>
+        <div class="ai-layout">
+          <section class="chat-panel" aria-label="Cuộc trò chuyện với AI">
+            <div class="chat-topbar"><div class="chat-identity"><div class="ai-avatar">✦</div><div><b>TienAnh AI</b><small><span class="status-dot"></span> <span id="aiStatusText">Đang kiểm tra kết nối...</span></small></div></div><button class="clear-chat-btn" id="clearChat" type="button">＋ Cuộc trò chuyện mới</button></div>
+            <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-relevant="additions"></div>
+            <div class="chat-suggestions" id="chatSuggestions">
+              <button type="button" data-prompt="Giải thích một khái niệm khó bằng ví dụ đơn giản.">✧ Giải thích dễ hiểu</button>
+              <button type="button" data-prompt="Giúp tôi tìm và sửa lỗi trong đoạn code này. Hãy giải thích nguyên nhân từng bước.">⌘ Gỡ lỗi code</button>
+              <button type="button" data-prompt="Lập cho tôi kế hoạch học tập 7 ngày, ngắn gọn và thực tế.">◷ Lập kế hoạch</button>
+              <button type="button" data-prompt="Giúp tôi phát triển ý tưởng này thành một dàn ý rõ ràng.">✎ Phát triển ý tưởng</button>
+            </div>
+            <form class="chat-composer" id="chatForm">
+              <label class="sr-only" for="chatInput">Nhập câu hỏi cho AI</label>
+              <textarea id="chatInput" rows="1" maxlength="4000" placeholder="Nhắn tin cho TienAnh AI..." autocomplete="off"></textarea>
+              <div class="composer-bottom"><span>Enter để gửi · Shift + Enter để xuống dòng</span><button class="send-btn" id="sendChat" type="submit" aria-label="Gửi tin nhắn">Gửi <span>↑</span></button></div>
+            </form>
+            <p class="chat-disclaimer">AI có thể trả lời chưa chính xác. Đừng gửi mật khẩu, khóa API hoặc thông tin cá nhân nhạy cảm.</p>
+          </section>
+          <aside class="ai-info-column">
+            <div class="ai-info-card ai-glow-card"><div class="ai-orb">✦</div><div class="eyebrow">YOUR AI COPILOT</div><h3>Một ý tưởng.<br><em>Nhiều hướng đi.</em></h3><p>Brainstorm, học kiến thức mới, rà soát code và biến câu hỏi thành các bước hành động cụ thể.</p></div>
+            <div class="ai-info-card"><div class="eyebrow">AI CAPABILITIES</div><div class="capability-row"><span>⌘</span><div><b>Code & Debug</b><small>Đọc code, tìm lỗi, giải thích logic.</small></div></div><div class="capability-row"><span>文</span><div><b>Learn & Explain</b><small>Giải thích theo từng bước, có ví dụ.</small></div></div><div class="capability-row"><span>✎</span><div><b>Write & Create</b><small>Lên ý tưởng, dàn ý và biên tập.</small></div></div><div class="capability-row"><span>◷</span><div><b>Plan & Organize</b><small>Chia mục tiêu thành việc nhỏ.</small></div></div></div>
+            <div class="ai-privacy-note"><span>◈</span><p><b>Quyền riêng tư</b><br>Tin nhắn AI chỉ được giữ trong bộ nhớ phiên trình duyệt này. Nội dung gửi tới nhà cung cấp AI để xử lý; không nhập bí mật hoặc dữ liệu nhạy cảm.</p></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="view-saved">
+        <div class="page-heading"><div class="eyebrow">YOUR SHORTLIST</div><h1>Đã <em>lưu</em></h1><p>Các công cụ bạn đánh dấu yêu thích.</p></div>
+        <div class="tool-grid" id="savedGrid"></div><p class="empty-state" id="savedEmpty">Chưa có công cụ yêu thích. Nhấn biểu tượng ♡ trong cửa sổ công cụ để lưu.</p>
+      </section>
+
+      <section class="view" id="view-about">
+        <div class="page-heading"><div class="eyebrow">BRAND / OWNERSHIP</div><h1>Về <em>TienAnh2011</em></h1><p>Thông tin thương hiệu và đơn vị phát triển sản phẩm.</p></div>
+        <div class="panel settings-panel">
+          <div class="setting-row"><div><b>Tên website</b><small>TienAnh2011</small></div></div>
+          <div class="setting-row"><div><b>Nhà phát triển</b><small>TienAnh2011</small></div></div>
+          <div class="setting-row"><div><b>Nhà sản xuất</b><small>TienAnh2011</small></div></div>
+          <div class="setting-row"><div><b>Phiên bản</b><small>2.0.0</small></div></div>
+          <p class="muted tiny">© 2026 TienAnh2011. All Rights Reserved.</p>
+        </div>
+      </section>
+
+      <section class="view" id="view-settings">
+        <div class="page-heading"><div class="eyebrow">PREFERENCES</div><h1>Cài <em>đặt</em></h1><p>Tùy chỉnh trải nghiệm TienAnh2011 trên thiết bị này.</p></div>
+        <div class="panel settings-panel">
+          <div class="setting-row"><div><b>Giao diện Neon Red</b><small>Chế độ tối với hiệu ứng kính mờ và điểm nhấn đỏ.</small></div><span class="pill">ACTIVE</span></div>
+          <div class="setting-row"><div><b>AI Assistant</b><small>AI cần backend hoạt động và biến môi trường OPENAI_API_KEY trên máy chủ.</small></div><button class="text-btn" data-go="ai">Mở AI →</button></div>
+          <div class="setting-row"><div><b>Dữ liệu cục bộ</b><small>Ghi chú và công việc được lưu trong trình duyệt.</small></div><span class="pill green-pill">ON DEVICE</span></div>
+          <div class="setting-row"><div><b>Xóa dữ liệu TienAnh2011</b><small>Xóa ghi chú, công việc và danh sách yêu thích trên thiết bị này.</small></div><button class="danger-btn" id="clearData">Xóa dữ liệu</button></div>
+          <p class="muted tiny">Lưu ý: dữ liệu cục bộ không tự đồng bộ giữa các thiết bị. Hãy xuất hoặc sao lưu nội dung quan trọng trước khi xóa dữ liệu trình duyệt.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="toolModal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header"><div><div class="eyebrow" id="modalEyebrow">TienAnh2011 TOOL</div><h2 id="modalTitle">Tool</h2></div><div class="modal-actions"><button class="icon-btn favorite-btn" id="favoriteBtn" title="Yêu thích">♡</button><button class="icon-btn" id="closeModal" aria-label="Đóng">✕</button></div></div>
+      <div class="modal-content" id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <footer class="mobile-footer">TienAnh2011 <span>·</span> DEVELOPED & PRODUCED BY TIENANH2011</footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: tienanh2011-hub
+    runtime: node
+    plan: free
+    buildCommand: npm run check
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: OPENAI_MODEL
+        value: gpt-6-luna
+      - key: AI_DAILY_REQUEST_LIMIT
+        value: "100"

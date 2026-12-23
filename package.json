@@ -1,0 +1,14 @@
+{
+  "name": "tienanh2011-hub",
+  "version": "2.0.0",
+  "private": true,
+  "description": "TienAnh2011 HUB — AI workspace and browser utilities",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
